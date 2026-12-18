@@ -10,7 +10,6 @@ interface ProjectCardProps {
 /** One project: gallery on one side, story, highlights and stack on the other. */
 export function ProjectCard({ project, index }: ProjectCardProps) {
   const isReversed = index % 2 === 1;
-  const number = String(index + 1).padStart(2, "0");
 
   return (
     <article className="grid items-center gap-10 border-t border-line py-16 lg:grid-cols-12 lg:gap-14">
@@ -18,9 +17,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
         <ProjectGallery screenshots={project.screenshots} />
       </div>
       <div className={`flex flex-col gap-6 lg:col-span-5 ${isReversed ? "lg:order-1" : ""}`}>
-        <p className="text-eyebrow text-ink-faint">
-          {number} · {project.context}
-        </p>
+        <p className="text-eyebrow text-ink-faint">{project.context}</p>
         <div className="flex flex-col gap-2">
           <h3 className="text-display-lg text-ink">{project.name}</h3>
           <p className="text-lead text-accent">{project.tagline}</p>

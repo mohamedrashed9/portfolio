@@ -11,7 +11,7 @@ export function ContactSection({ profile }: ContactSectionProps) {
 
   return (
     <footer id="contact" className="scroll-mt-16 bg-night text-on-night">
-      <div className="mx-auto max-w-6xl px-5 py-24 sm:px-8">
+      <div className="mx-auto max-w-7xl px-5 py-24 sm:px-8">
         <p className="text-eyebrow mb-6 text-on-night-muted">04 · Contact</p>
         <h2 className="text-display-xl max-w-4xl">Have a frontend role in mind? Let&apos;s talk.</h2>
         <a
@@ -30,7 +30,7 @@ export function ContactSection({ profile }: ContactSectionProps) {
         </div>
       </div>
       <div className="border-t border-night-line">
-        <p className="text-body-sm mx-auto max-w-6xl px-5 py-6 text-on-night-muted sm:px-8">
+        <p className="text-body-sm mx-auto max-w-7xl px-5 py-6 text-on-night-muted sm:px-8">
           © {year} {profile.name} · Built with Next.js and Tailwind CSS
         </p>
       </div>

@@ -9,7 +9,7 @@ interface ExperienceSectionProps {
 /** Work experience next to education and spoken languages. */
 export function ExperienceSection({ profile }: ExperienceSectionProps) {
   return (
-    <section id="experience" className="mx-auto max-w-6xl scroll-mt-16 px-5 py-24 sm:px-8">
+    <section id="experience" className="mx-auto max-w-7xl scroll-mt-16 px-5 py-24 sm:px-8">
       <SectionHeading eyebrow="03 · Experience" title="Where I've been building." />
       <div className="grid gap-12 lg:grid-cols-2">
         <div>

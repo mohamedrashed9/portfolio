@@ -9,7 +9,7 @@ interface SkillsSectionProps {
 export function SkillsSection({ skills }: SkillsSectionProps) {
   return (
     <section id="skills" className="scroll-mt-16 bg-night py-24">
-      <div className="mx-auto max-w-6xl px-5 sm:px-8">
+      <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading eyebrow="02 · Skills" title="The toolkit behind the work." tone="night" />
         <div className="grid gap-px overflow-hidden rounded-2xl border border-night-line bg-night-line sm:grid-cols-2 lg:grid-cols-3">
           {skills.map((group) => (
