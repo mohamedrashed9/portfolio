@@ -22,7 +22,7 @@ export function SiteHeader({ name, cvUrl }: SiteHeaderProps) {
           <span className="flex size-10 shrink-0 items-center justify-center rounded-full border border-night-line text-on-night transition-transform duration-200 group-hover:scale-110">
             <CodeMark className="size-5" />
           </span>
-          <span className="text-body whitespace-nowrap tracking-tight text-on-night sm:text-lead font-medium">{name}</span>
+          <span className="text-body whitespace-nowrap tracking-tight text-on-night sm:text-lead font-normal">{name}</span>
         </a>
         <nav aria-label="Sections" className="hidden items-center gap-8 md:flex">
           {navItems.map((item) => (
