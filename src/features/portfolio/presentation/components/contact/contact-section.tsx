@@ -16,7 +16,7 @@ export function ContactSection({ profile }: ContactSectionProps) {
         <h2 className="text-display-xl max-w-4xl">Have a frontend role in mind? Let&apos;s talk.</h2>
         <a
           href={`mailto:${profile.email}`}
-          className="text-lead mt-10 inline-block break-all text-on-night underline decoration-accent decoration-2 underline-offset-8 transition-colors hover:text-accent-soft"
+          className="text-lead link-underline mt-10 inline-block break-all text-on-night"
         >
           {profile.email}
         </a>

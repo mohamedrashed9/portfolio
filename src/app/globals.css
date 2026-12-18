@@ -14,6 +14,7 @@
   --color-night-line: #2a302d;
   --color-on-night: #eef0ec;
   --color-on-night-muted: #a3aaa5;
+  --shadow-lift: 0 10px 24px -10px rgb(17 20 19 / 0.45);
 }
 
 @theme inline {
@@ -87,4 +88,37 @@ body {
 
 ::selection {
   background: var(--color-accent-soft);
+}
+
+/* Hover feedback is motion only, so colors never change on hover. */
+@utility hover-lift {
+  transition:
+    transform 200ms ease,
+    box-shadow 200ms ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lift);
+  }
+}
+
+@utility link-underline {
+  padding-bottom: 2px;
+  background-image: linear-gradient(currentColor, currentColor);
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  background-size: 0 1.5px;
+  transition: background-size 250ms ease;
+
+  &:hover {
+    background-size: 100% 1.5px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0ms !important;
+  }
 }

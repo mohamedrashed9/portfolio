@@ -15,7 +15,7 @@ export function ProjectLinks({ links, note }: ProjectLinksProps) {
           href={link.href}
           target="_blank"
           rel="noreferrer"
-          className="text-label inline-flex items-center gap-1.5 text-ink underline decoration-line decoration-2 underline-offset-4 transition-colors hover:decoration-accent"
+          className="text-label link-underline inline-flex items-center gap-1.5 text-ink"
         >
           {link.label}
           <span aria-hidden>↗</span>
