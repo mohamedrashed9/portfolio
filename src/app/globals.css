@@ -123,3 +123,27 @@ body {
     transition-duration: 0ms !important;
   }
 }
+
+/* Arabic pages use Cairo, and drop the tight Latin letter-spacing, which breaks joined Arabic letters. */
+html[lang="ar"] {
+  --font-display: var(--font-cairo);
+  --font-sans: var(--font-cairo);
+  --font-mono: var(--font-cairo);
+}
+
+/* A label in the other language (the language switch) keeps that language's font. */
+html:not([lang="ar"]) [lang="ar"] {
+  font-family: var(--font-cairo);
+}
+
+html[lang="ar"] [lang="en"] {
+  font-family: var(--font-geist-sans);
+}
+
+html[lang="ar"] :is(.text-display-xl, .text-display-lg, .text-title, .text-eyebrow) {
+  letter-spacing: 0;
+}
+
+html[lang="ar"] :is(.text-display-xl, .text-display-lg) {
+  line-height: 1.25;
+}

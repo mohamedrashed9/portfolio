@@ -1,14 +1,21 @@
+import type { Locale } from "../../domain/entities/locale";
+import type { Profile } from "../../domain/entities/profile";
+import type { Project } from "../../domain/entities/project";
 import type { PortfolioRepository } from "../../domain/repositories/portfolio-repository";
-import { profileContent, projectsContent } from "../datasources/portfolio-content";
+import { profileContentAr, projectsContentAr } from "../datasources/portfolio-content-ar";
+import { profileContentEn, projectsContentEn } from "../datasources/portfolio-content-en";
 
-/** Serves the portfolio from the static content bundled with the site. */
+const profiles: Record<Locale, Profile> = { en: profileContentEn, ar: profileContentAr };
+const projects: Record<Locale, Project[]> = { en: projectsContentEn, ar: projectsContentAr };
+
+/** Serves the portfolio from the static content bundled with the site, one copy per language. */
 export const portfolioRepository: PortfolioRepository = {
-  /** Returns the owner's profile. */
-  async getProfile() {
-    return profileContent;
+  /** Returns the owner's profile in the given language. */
+  async getProfile(locale) {
+    return profiles[locale];
   },
-  /** Returns the projects in display order. */
-  async getProjects() {
-    return projectsContent;
+  /** Returns the projects in display order, in the given language. */
+  async getProjects(locale) {
+    return projects[locale];
   },
 };

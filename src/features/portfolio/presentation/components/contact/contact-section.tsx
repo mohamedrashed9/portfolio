@@ -1,37 +1,41 @@
 import type { Profile } from "../../../domain/entities/profile";
+import type { UiCopy } from "../../i18n/ui-copy";
 import { ButtonLink } from "../shared/button-link";
 
 interface ContactSectionProps {
   profile: Profile;
+  copy: UiCopy["contact"];
+  downloadCv: string;
 }
 
 /** Closing call to action with the email, GitHub and CV, followed by the footer line. */
-export function ContactSection({ profile }: ContactSectionProps) {
+export function ContactSection({ profile, copy, downloadCv }: ContactSectionProps) {
   const year = 2026;
 
   return (
     <footer id="contact" className="scroll-mt-16 bg-night text-on-night">
       <div className="mx-auto max-w-7xl px-5 py-24 sm:px-8">
-        <p className="text-eyebrow mb-6 text-on-night-muted">04 · Contact</p>
-        <h2 className="text-display-xl max-w-4xl">Have a frontend role in mind? Let&apos;s talk.</h2>
+        <p className="text-eyebrow mb-6 text-on-night-muted">{copy.eyebrow}</p>
+        <h2 className="text-display-xl max-w-4xl">{copy.title}</h2>
         <a
           href={`mailto:${profile.email}`}
+          dir="ltr"
           className="text-lead link-underline mt-10 inline-block break-all text-on-night"
         >
           {profile.email}
         </a>
         <div className="mt-10 flex flex-wrap gap-3">
           <ButtonLink href={profile.githubUrl} variant="ghost-night" external>
-            GitHub
+            {copy.github}
           </ButtonLink>
           <ButtonLink href={profile.cvUrl} variant="ghost-night" download>
-            Download CV
+            {downloadCv}
           </ButtonLink>
         </div>
       </div>
       <div className="border-t border-night-line">
         <p className="text-body-sm mx-auto max-w-7xl px-5 py-6 text-on-night-muted sm:px-8">
-          © {year} {profile.name} · Built with Next.js and Tailwind CSS
+          © {year} {profile.name} · {copy.builtWith}
         </p>
       </div>
     </footer>

@@ -5,10 +5,11 @@ import { ProjectLinks } from "./project-links";
 interface ProjectCardProps {
   project: Project;
   index: number;
+  stackLabel: string;
 }
 
 /** One project: gallery on one side, story, highlights and stack on the other. */
-export function ProjectCard({ project, index }: ProjectCardProps) {
+export function ProjectCard({ project, index, stackLabel }: ProjectCardProps) {
   const isReversed = index % 2 === 1;
 
   return (
@@ -31,7 +32,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
             </li>
           ))}
         </ul>
-        <ul className="flex flex-wrap gap-2" aria-label="Tech stack">
+        <ul className="flex flex-wrap gap-2" aria-label={stackLabel}>
           {project.stack.map((tech) => (
             <li key={tech} className="text-body-sm rounded-full border border-line bg-surface px-3 py-1 text-ink-muted">
               {tech}

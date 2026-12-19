@@ -1,12 +1,11 @@
-const facts = [
-  { value: "EN + AR", label: "Bilingual, right-to-left interfaces" },
-  { value: "200+", label: "Playwright UI tests on one app" },
-  { value: "13", label: "Feature slices in one production app" },
-  { value: "PWA", label: "Offline-ready, shipped to Android" },
-];
+import type { HeroFact } from "../../i18n/ui-copy";
+
+interface HeroFactsProps {
+  facts: HeroFact[];
+}
 
 /** A row of short, checkable facts under the hero. */
-export function HeroFacts() {
+export function HeroFacts({ facts }: HeroFactsProps) {
   return (
     <dl className="mt-24 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-line bg-line lg:grid-cols-4">
       {facts.map((fact) => (

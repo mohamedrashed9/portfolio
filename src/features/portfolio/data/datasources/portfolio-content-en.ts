@@ -2,7 +2,7 @@ import type { Profile } from "../../domain/entities/profile";
 import type { Project } from "../../domain/entities/project";
 
 // The portfolio has no API: its content is static and ships with the build.
-export const profileContent: Profile = {
+export const profileContentEn: Profile = {
   name: "Mohamed Rashed",
   role: "Frontend Developer",
   headline: "I build bilingual, production-ready web apps with Next.js, React and TypeScript.",
@@ -53,7 +53,7 @@ export const profileContent: Profile = {
   languages: ["Arabic (native)", "English (intermediate)", "Russian (intermediate)"],
 };
 
-export const projectsContent: Project[] = [
+export const projectsContentEn: Project[] = [
   {
     slug: "bisku-market",
     name: "Bisku Market",
@@ -125,8 +125,8 @@ export const projectsContent: Project[] = [
         kind: "mobile",
       },
     ],
-    links: [{ label: "Source code", href: "https://github.com/mohamedrashed9/Memories-map" }],
-    note: "Screenshots use made-up demo data.",
+    links: [{ label: "Screenshots", href: "https://github.com/mohamedrashed9/Memories-map" }],
+    note: "Source code is private. Screenshots use made-up demo data.",
   },
   {
     slug: "mizan",

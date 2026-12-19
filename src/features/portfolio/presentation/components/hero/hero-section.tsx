@@ -1,5 +1,6 @@
 import type { Profile } from "../../../domain/entities/profile";
 import type { ProjectScreenshot } from "../../../domain/entities/project";
+import type { UiCopy } from "../../i18n/ui-copy";
 import { ButtonLink } from "../shared/button-link";
 import { HeroFacts } from "./hero-facts";
 import { HeroShowcase } from "./hero-showcase";
@@ -7,10 +8,11 @@ import { HeroShowcase } from "./hero-showcase";
 interface HeroSectionProps {
   profile: Profile;
   showcase?: { desktop: ProjectScreenshot; phone: ProjectScreenshot };
+  copy: UiCopy["hero"];
 }
 
 /** Opening section: role, headline, intro and contact links, beside a preview of real work. */
-export function HeroSection({ profile, showcase }: HeroSectionProps) {
+export function HeroSection({ profile, showcase, copy }: HeroSectionProps) {
   return (
     <section id="top" className="mx-auto max-w-7xl px-5 pt-16 pb-24 sm:px-8 lg:pt-24">
       <div className="grid items-center gap-16 lg:grid-cols-12 lg:gap-10">
@@ -30,12 +32,12 @@ export function HeroSection({ profile, showcase }: HeroSectionProps) {
           <p className="text-lead mt-8 max-w-2xl text-ink">{profile.headline}</p>
           <p className="text-body mt-4 max-w-2xl text-ink-muted">{profile.intro}</p>
           <div className="mt-10 flex flex-wrap gap-3">
-            <ButtonLink href="#work">See my work</ButtonLink>
+            <ButtonLink href="#work">{copy.seeWork}</ButtonLink>
             <ButtonLink href={`mailto:${profile.email}`} variant="secondary">
-              Email me
+              {copy.emailMe}
             </ButtonLink>
             <ButtonLink href={profile.githubUrl} variant="secondary" external>
-              GitHub
+              {copy.github}
             </ButtonLink>
           </div>
         </div>
@@ -45,7 +47,7 @@ export function HeroSection({ profile, showcase }: HeroSectionProps) {
           </div>
         )}
       </div>
-      <HeroFacts />
+      <HeroFacts facts={copy.facts} />
     </section>
   );
 }
