@@ -56,7 +56,7 @@ const english: UiCopy = {
     emailMe: "Email me",
     github: "GitHub",
     facts: [
-      { value: "EN + AR", label: "Bilingual, right-to-left interfaces" },
+      { value: "EN/AR/RU", label: "Interfaces in three languages, right-to-left included" },
       { value: "200+", label: "Playwright UI tests on one app" },
       { value: "13", label: "Feature slices in one production app" },
       { value: "PWA", label: "Offline-ready, shipped to Android" },
@@ -96,7 +96,7 @@ const arabic: UiCopy = {
     emailMe: "ابعتلي إيميل",
     github: "GitHub",
     facts: [
-      { value: "EN + AR", label: "واجهات بلغتين ومن اليمين لليسار" },
+      { value: "EN/AR/RU", label: "واجهات بتلات لغات، منها اليمين لليسار" },
       { value: "+200", label: "اختبار Playwright لواجهة تطبيق واحد" },
       { value: "13", label: "جزء مستقل في تطبيق واحد شغال" },
       { value: "PWA", label: "بيشتغل من غير إنترنت ومتاح على أندرويد" },
@@ -136,7 +136,7 @@ const russian: UiCopy = {
     emailMe: "Написать на почту",
     github: "GitHub",
     facts: [
-      { value: "EN + AR", label: "Двуязычные интерфейсы справа налево" },
+      { value: "EN/AR/RU", label: "Интерфейсы на трёх языках, включая справа налево" },
       { value: "200+", label: "UI-тестов Playwright в одном приложении" },
       { value: "13", label: "Модулей в одном рабочем приложении" },
       { value: "PWA", label: "Работает офлайн, выпущено под Android" },
