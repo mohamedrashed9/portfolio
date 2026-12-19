@@ -10,3 +10,13 @@ describe("hero facts", () => {
     expect(languageFact?.label).not.toMatch(/bilingual|بلغتين|двуязычн/i);
   });
 });
+
+describe("work section title", () => {
+  it.each([
+    { locale: "en" as const, three: /three languages/ },
+    { locale: "ar" as const, three: /تلات لغات/ },
+    { locale: "ru" as const, three: /трёх языках/ },
+  ])("says three languages in $locale", ({ locale, three }) => {
+    expect(getUiCopy(locale).work.title).toMatch(three);
+  });
+});

@@ -62,7 +62,7 @@ const english: UiCopy = {
       { value: "PWA", label: "Offline-ready, shipped to Android" },
     ],
   },
-  work: { eyebrow: "01 · Selected work", title: "Real products, shipped in two languages.", stackLabel: "Tech stack" },
+  work: { eyebrow: "01 · Selected work", title: "Real products, shipped in three languages.", stackLabel: "Tech stack" },
   skills: { eyebrow: "02 · Skills", title: "The toolkit behind the work." },
   experience: {
     eyebrow: "03 · Experience",
@@ -102,7 +102,7 @@ const arabic: UiCopy = {
       { value: "PWA", label: "بيشتغل من غير إنترنت ومتاح على أندرويد" },
     ],
   },
-  work: { eyebrow: "01 · أعمال مختارة", title: "منتجات حقيقية، شغالة بلغتين.", stackLabel: "التقنيات" },
+  work: { eyebrow: "01 · أعمال مختارة", title: "منتجات حقيقية، شغالة بتلات لغات.", stackLabel: "التقنيات" },
   skills: { eyebrow: "02 · المهارات", title: "الأدوات اللي ورا الشغل." },
   experience: {
     eyebrow: "03 · الخبرة",
@@ -142,7 +142,7 @@ const russian: UiCopy = {
       { value: "PWA", label: "Работает офлайн, выпущено под Android" },
     ],
   },
-  work: { eyebrow: "01 · Избранные проекты", title: "Реальные продукты на двух языках.", stackLabel: "Стек" },
+  work: { eyebrow: "01 · Избранные проекты", title: "Реальные продукты на трёх языках.", stackLabel: "Стек" },
   skills: { eyebrow: "02 · Навыки", title: "Инструменты, на которых всё построено." },
   experience: {
     eyebrow: "03 · Опыт",
