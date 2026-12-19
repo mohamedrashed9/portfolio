@@ -136,7 +136,7 @@ html:not([lang="ar"]) [lang="ar"] {
   font-family: var(--font-cairo);
 }
 
-html[lang="ar"] [lang="en"] {
+html[lang="ar"] :is([lang="en"], [lang="ru"]) {
   font-family: var(--font-geist-sans);
 }
 
@@ -148,7 +148,16 @@ html[lang="ar"] :is(.text-display-xl, .text-display-lg) {
   line-height: 1.25;
 }
 
-/* Arabic glyphs run wider than Latin ones, so the hero title is smaller to keep the role on one line. */
+/* Arabic glyphs and the long Russian role run wider than English, so the hero title is smaller to keep the role on one line. */
 html[lang="ar"] .text-display-xl {
   font-size: clamp(2rem, 4.4vw, 4rem);
+}
+
+html[lang="ru"] .text-display-xl {
+  font-size: clamp(1.75rem, 4.2vw, 3.75rem);
+}
+
+/* In Arabic and Russian the role stays on one line; English keeps wrapping on very narrow phones. */
+html:is([lang="ar"], [lang="ru"]) .text-display-xl > span {
+  white-space: nowrap;
 }

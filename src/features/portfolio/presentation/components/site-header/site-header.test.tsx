@@ -54,4 +54,24 @@ describe("SiteHeader", () => {
     const menu = screen.getByRole("navigation", { name: "القائمة" });
     expect(within(menu).getByRole("link", { name: "المهارات" })).toHaveAttribute("href", "#skills");
   });
+
+  it("links the English page to both the Arabic and the Russian pages", () => {
+    render(<SiteHeader name="Mohamed Rashed" cvUrl="/cv.pdf" locale="en" />);
+
+    expect(screen.getByRole("link", { name: "العربية" })).toHaveAttribute("href", "/ar");
+    const russian = screen.getByRole("link", { name: "Русский" });
+    expect(russian).toHaveAttribute("href", "/ru");
+    expect(russian).toHaveAttribute("hreflang", "ru");
+  });
+
+  it("shows Russian labels on the Russian page and links to the other two languages", async () => {
+    const user = userEvent.setup();
+    render(<SiteHeader name="Мохамед Рашед" cvUrl="/cv.pdf" locale="ru" />);
+
+    expect(screen.getByRole("link", { name: "English" })).toHaveAttribute("href", "/");
+    expect(screen.getByRole("link", { name: "العربية" })).toHaveAttribute("href", "/ar");
+    await user.click(screen.getByRole("button", { name: "Открыть меню" }));
+    const menu = screen.getByRole("navigation", { name: "Меню" });
+    expect(within(menu).getByRole("link", { name: "Навыки" })).toHaveAttribute("href", "#skills");
+  });
 });

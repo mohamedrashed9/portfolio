@@ -5,6 +5,20 @@ export interface NavItem {
   href: string;
 }
 
+/** One language version of the page, named in its own language so every visitor can find theirs. */
+export interface LanguageOption {
+  locale: Locale;
+  name: string;
+  code: string;
+  href: string;
+}
+
+export const languageOptions: LanguageOption[] = [
+  { locale: "en", name: "English", code: "EN", href: "/" },
+  { locale: "ar", name: "العربية", code: "AR", href: "/ar" },
+  { locale: "ru", name: "Русский", code: "RU", href: "/ru" },
+];
+
 export interface HeroFact {
   value: string;
   label: string;
@@ -18,7 +32,6 @@ export interface UiCopy {
   openMenu: string;
   closeMenu: string;
   downloadCv: string;
-  languageSwitch: { label: string; href: string; locale: Locale };
   hero: { seeWork: string; emailMe: string; github: string; facts: HeroFact[] };
   work: { eyebrow: string; title: string; stackLabel: string };
   skills: { eyebrow: string; title: string };
@@ -38,7 +51,6 @@ const english: UiCopy = {
   openMenu: "Open menu",
   closeMenu: "Close menu",
   downloadCv: "Download CV",
-  languageSwitch: { label: "العربية", href: "/ar", locale: "ar" },
   hero: {
     seeWork: "See my work",
     emailMe: "Email me",
@@ -79,7 +91,6 @@ const arabic: UiCopy = {
   openMenu: "فتح القائمة",
   closeMenu: "إغلاق القائمة",
   downloadCv: "تحميل الـ CV",
-  languageSwitch: { label: "English", href: "/", locale: "en" },
   hero: {
     seeWork: "شوف أعمالي",
     emailMe: "ابعتلي إيميل",
@@ -108,7 +119,47 @@ const arabic: UiCopy = {
   },
 };
 
-const copies: Record<Locale, UiCopy> = { en: english, ar: arabic };
+const russian: UiCopy = {
+  nav: [
+    { label: "Проекты", href: "#work" },
+    { label: "Навыки", href: "#skills" },
+    { label: "Опыт", href: "#experience" },
+    { label: "Контакты", href: "#contact" },
+  ],
+  navLabel: "Разделы",
+  menuLabel: "Меню",
+  openMenu: "Открыть меню",
+  closeMenu: "Закрыть меню",
+  downloadCv: "Скачать резюме",
+  hero: {
+    seeWork: "Мои проекты",
+    emailMe: "Написать на почту",
+    github: "GitHub",
+    facts: [
+      { value: "EN + AR", label: "Двуязычные интерфейсы справа налево" },
+      { value: "200+", label: "UI-тестов Playwright в одном приложении" },
+      { value: "13", label: "Модулей в одном рабочем приложении" },
+      { value: "PWA", label: "Работает офлайн, выпущено под Android" },
+    ],
+  },
+  work: { eyebrow: "01 · Избранные проекты", title: "Реальные продукты на двух языках.", stackLabel: "Стек" },
+  skills: { eyebrow: "02 · Навыки", title: "Инструменты, на которых всё построено." },
+  experience: {
+    eyebrow: "03 · Опыт",
+    title: "Где я работал.",
+    experience: "Опыт работы",
+    education: "Образование",
+    languages: "Языки",
+  },
+  contact: {
+    eyebrow: "04 · Контакты",
+    title: "Ищете frontend-разработчика? Давайте обсудим.",
+    github: "GitHub",
+    builtWith: "Сделано на Next.js и Tailwind CSS",
+  },
+};
+
+const copies: Record<Locale, UiCopy> = { en: english, ar: arabic, ru: russian };
 
 /** Returns the page's fixed labels in the given language. */
 export function getUiCopy(locale: Locale): UiCopy {

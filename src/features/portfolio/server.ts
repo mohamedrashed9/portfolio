@@ -15,7 +15,8 @@ export function loadProjects(locale: Locale) {
   return getProjects({ repository: portfolioRepository, locale });
 }
 
-const pagePaths: Record<Locale, string> = { en: "/", ar: "/ar" };
+const pagePaths: Record<Locale, string> = { en: "/", ar: "/ar", ru: "/ru" };
+const openGraphLocales: Record<Locale, string> = { en: "en_US", ar: "ar_EG", ru: "ru_RU" };
 
 const pageText: Record<Locale, { title: string; description: string; ogDescription: string }> = {
   en: {
@@ -29,9 +30,15 @@ const pageText: Record<Locale, { title: string; description: string; ogDescripti
     description: "مطوّر واجهات أمامية ببني تطبيقات ويب بلغتين وجاهزة للإنتاج بـ Next.js و React و TypeScript.",
     ogDescription: "تطبيقات ويب بلغتين وجاهزة للإنتاج بـ Next.js و React و TypeScript.",
   },
+  ru: {
+    title: "Мохамед Рашед — Frontend-разработчик",
+    description:
+      "Frontend-разработчик: двуязычные веб-приложения, готовые к продакшену, на Next.js, React и TypeScript.",
+    ogDescription: "Двуязычные веб-приложения на Next.js, React и TypeScript, готовые к продакшену.",
+  },
 };
 
-/** Page metadata for one language, with hreflang links that tie the English and Arabic pages together. */
+/** Page metadata for one language, with hreflang links that tie every language version together. */
 export function buildPortfolioMetadata(locale: Locale): Metadata {
   const text = pageText[locale];
   return {
@@ -39,14 +46,14 @@ export function buildPortfolioMetadata(locale: Locale): Metadata {
     description: text.description,
     alternates: {
       canonical: pagePaths[locale],
-      languages: { en: pagePaths.en, ar: pagePaths.ar, "x-default": pagePaths.en },
+      languages: { en: pagePaths.en, ar: pagePaths.ar, ru: pagePaths.ru, "x-default": pagePaths.en },
     },
     openGraph: {
       title: text.title,
       description: text.ogDescription,
       images: ["/projects/bisku-home.jpg"],
       type: "website",
-      locale: locale === "ar" ? "ar_EG" : "en_US",
+      locale: openGraphLocales[locale],
     },
   };
 }

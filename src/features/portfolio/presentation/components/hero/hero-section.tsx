@@ -27,7 +27,7 @@ export function HeroSection({ profile, showcase, copy }: HeroSectionProps) {
           </p>
           <h1 className="text-display-xl text-ink">
             <span className="block whitespace-nowrap">{profile.name}</span>
-            <span className="block whitespace-nowrap text-accent">{profile.role}</span>
+            <span className="block text-accent">{profile.role}</span>
           </h1>
           <p className="text-lead mt-8 max-w-2xl text-ink">{profile.headline}</p>
           <p className="text-body mt-4 max-w-2xl text-ink-muted">{profile.intro}</p>

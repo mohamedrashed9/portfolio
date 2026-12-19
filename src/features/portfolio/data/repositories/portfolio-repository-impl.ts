@@ -4,9 +4,10 @@ import type { Project } from "../../domain/entities/project";
 import type { PortfolioRepository } from "../../domain/repositories/portfolio-repository";
 import { profileContentAr, projectsContentAr } from "../datasources/portfolio-content-ar";
 import { profileContentEn, projectsContentEn } from "../datasources/portfolio-content-en";
+import { profileContentRu, projectsContentRu } from "../datasources/portfolio-content-ru";
 
-const profiles: Record<Locale, Profile> = { en: profileContentEn, ar: profileContentAr };
-const projects: Record<Locale, Project[]> = { en: projectsContentEn, ar: projectsContentAr };
+const profiles: Record<Locale, Profile> = { en: profileContentEn, ar: profileContentAr, ru: profileContentRu };
+const projects: Record<Locale, Project[]> = { en: projectsContentEn, ar: projectsContentAr, ru: projectsContentRu };
 
 /** Serves the portfolio from the static content bundled with the site, one copy per language. */
 export const portfolioRepository: PortfolioRepository = {

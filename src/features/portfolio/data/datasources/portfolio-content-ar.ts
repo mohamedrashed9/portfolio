@@ -1,49 +1,22 @@
-import type { Profile, SkillGroup } from "../../domain/entities/profile";
-import type { Project } from "../../domain/entities/project";
+import type { Profile } from "../../domain/entities/profile";
 import { profileContentEn, projectsContentEn } from "./portfolio-content-en";
+import { translateProjects, translateSkills, type ProjectText, type SkillLabels } from "./translate-content";
 
-type ProjectText = Pick<Project, "tagline" | "context" | "summary" | "highlights" | "note"> & {
-  screenshotAlts: string[];
-  linkLabels: string[];
+/** Skill labels in Arabic; the tool names themselves stay in English. */
+const skillLabels: SkillLabels = {
+  groups: {
+    Languages: "لغات البرمجة",
+    Frameworks: "أطر العمل",
+    Styling: "التصميم",
+    "State and data": "الحالة والبيانات",
+    Quality: "الجودة",
+    Tooling: "الأدوات",
+  },
+  items: {
+    "Responsive design": "تصميم متجاوب",
+    "Right-to-left layouts": "واجهات من اليمين لليسار",
+  },
 };
-
-/** Labels of the skill groups in Arabic; the tool names themselves stay in English. */
-const skillGroupLabels: Record<string, string> = {
-  Languages: "لغات البرمجة",
-  Frameworks: "أطر العمل",
-  Styling: "التصميم",
-  "State and data": "الحالة والبيانات",
-  Quality: "الجودة",
-  Tooling: "الأدوات",
-};
-
-/** Skill items that are words rather than tool names, so they read naturally in Arabic. */
-const skillItemLabels: Record<string, string> = {
-  "Responsive design": "تصميم متجاوب",
-  "Right-to-left layouts": "واجهات من اليمين لليسار",
-};
-
-/** Translates the English skill groups, keeping every group and tool in the same order. */
-function translateSkills(skills: SkillGroup[]): SkillGroup[] {
-  return skills.map((group) => ({
-    label: skillGroupLabels[group.label] ?? group.label,
-    items: group.items.map((item) => skillItemLabels[item] ?? item),
-  }));
-}
-
-/** Builds the Arabic copy of a project from its English one, so slugs, links and images never drift apart. */
-function translateProject(project: Project, text: ProjectText): Project {
-  return {
-    ...project,
-    tagline: text.tagline,
-    context: text.context,
-    summary: text.summary,
-    highlights: text.highlights,
-    note: text.note,
-    screenshots: project.screenshots.map((shot, index) => ({ ...shot, alt: text.screenshotAlts[index] ?? shot.alt })),
-    links: project.links.map((link, index) => ({ ...link, label: text.linkLabels[index] ?? link.label })),
-  };
-}
 
 const projectTexts: Record<string, ProjectText> = {
   "bisku-market": {
@@ -110,7 +83,7 @@ export const profileContentAr: Profile = {
     "بحوّل مواصفات المنتج والتصميمات لواجهات سريعة وسهلة الاستخدام بتشتغل بالعربي والإنجليزي، من أول شاشة لحد الدفع. ببني التطبيقات بـ Clean Architecture، وبراجع كل رد من الـ API، وبسلّم الشغل باختبارات و CI.",
   location: "شبين الكوم، مصر",
   availability: "متاح للعمل عن بُعد أو من المكتب",
-  skills: translateSkills(profileContentEn.skills),
+  skills: translateSkills(profileContentEn.skills, skillLabels),
   experience: [
     {
       title: "مطوّر واجهات أمامية (بعقد)",
@@ -134,7 +107,4 @@ export const profileContentAr: Profile = {
   languages: ["العربية (اللغة الأم)", "الإنجليزية (متوسط)", "الروسية (متوسط)"],
 };
 
-export const projectsContentAr: Project[] = projectsContentEn.map((project) => {
-  const text = projectTexts[project.slug];
-  return text ? translateProject(project, text) : project;
-});
+export const projectsContentAr = translateProjects(projectsContentEn, projectTexts);

@@ -33,7 +33,31 @@ describe("getProjects", () => {
   });
 });
 
+describe("getProjects in Russian", () => {
+  it("serves the same projects, in the same order and with the same links, in Russian", async () => {
+    const english = await getProjects({ repository: portfolioRepository, locale: "en" });
+    const russian = await getProjects({ repository: portfolioRepository, locale: "ru" });
+
+    expect(russian.map((project) => project.slug)).toEqual(english.map((project) => project.slug));
+    expect(russian.map((project) => project.links.map((link) => link.href))).toEqual(
+      english.map((project) => project.links.map((link) => link.href)),
+    );
+    for (const project of russian) {
+      expect(project.summary).toMatch(/[\u0400-\u04FF]/);
+      expect(project.highlights.every((highlight) => /[\u0400-\u04FF]/.test(highlight))).toBe(true);
+    }
+  });
+});
+
 describe("getProfile", () => {
+  it("returns the profile written in Russian for the Russian locale", async () => {
+    const profile = await getProfile({ repository: portfolioRepository, locale: "ru" });
+
+    expect(profile.name).toBe("Мохамед Рашед");
+    expect(profile.headline).toMatch(/[\u0400-\u04FF]/);
+    expect(profile.email).toBe("mohamed.rashed.dev@gmail.com");
+  });
+
   it("returns the profile written in Arabic for the Arabic locale", async () => {
     const profile = await getProfile({ repository: portfolioRepository, locale: "ar" });
 

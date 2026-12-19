@@ -32,7 +32,7 @@ export function SiteHeader({ name, cvUrl, locale }: SiteHeaderProps) {
           ))}
         </nav>
         <div className="flex shrink-0 items-center gap-4 md:gap-6">
-          <LanguageSwitch target={copy.languageSwitch} />
+          <LanguageSwitch current={locale} />
           <div className="hidden md:block">
             <ButtonLink href={cvUrl} variant="ghost-night" download>
               {copy.downloadCv}
