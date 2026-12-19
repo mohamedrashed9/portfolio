@@ -23,6 +23,19 @@
   --font-mono: var(--font-geist-mono);
 }
 
+/*
+ * Hero name and role: one size and weight in every language. The size follows the column width (needs an
+ * @container ancestor) so the longest line, the Russian role, always fits on one line.
+ */
+@utility text-display-hero {
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 9.2cqi, 4.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.045em;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
 @utility text-display-xl {
   font-family: var(--font-display);
   font-size: clamp(2.25rem, 5.5vw, 5rem);
@@ -140,24 +153,11 @@ html[lang="ar"] :is([lang="en"], [lang="ru"]) {
   font-family: var(--font-geist-sans);
 }
 
-html[lang="ar"] :is(.text-display-xl, .text-display-lg, .text-title, .text-eyebrow) {
+html[lang="ar"] :is(.text-display-hero, .text-display-xl, .text-display-lg, .text-title, .text-eyebrow) {
   letter-spacing: 0;
 }
 
-html[lang="ar"] :is(.text-display-xl, .text-display-lg) {
+html[lang="ar"] :is(.text-display-hero, .text-display-xl, .text-display-lg) {
   line-height: 1.25;
 }
 
-/* Arabic glyphs and the long Russian role run wider than English, so the hero title is smaller to keep the role on one line. */
-html[lang="ar"] .text-display-xl {
-  font-size: clamp(2rem, 4.4vw, 4rem);
-}
-
-html[lang="ru"] .text-display-xl {
-  font-size: clamp(1.75rem, 4.2vw, 3.75rem);
-}
-
-/* In Arabic and Russian the role stays on one line; English keeps wrapping on very narrow phones. */
-html:is([lang="ar"], [lang="ru"]) .text-display-xl > span {
-  white-space: nowrap;
-}

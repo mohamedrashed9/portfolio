@@ -16,7 +16,7 @@ export function HeroSection({ profile, showcase, copy }: HeroSectionProps) {
   return (
     <section id="top" className="mx-auto max-w-7xl px-5 pt-16 pb-24 sm:px-8 lg:pt-24">
       <div className="grid items-center gap-16 lg:grid-cols-12 lg:gap-10">
-        <div className="lg:col-span-7">
+        <div className="@container lg:col-span-7">
           <p className="text-eyebrow mb-8 flex flex-wrap items-center gap-x-3 gap-y-2 text-ink-muted">
             <span className="inline-flex items-center gap-2 text-accent">
               <span className="size-2 rounded-full bg-accent" aria-hidden />
@@ -25,8 +25,8 @@ export function HeroSection({ profile, showcase, copy }: HeroSectionProps) {
             <span aria-hidden>·</span>
             <span>{profile.location}</span>
           </p>
-          <h1 className="text-display-xl text-ink">
-            <span className="block whitespace-nowrap">{profile.name}</span>
+          <h1 className="text-display-hero text-ink">
+            <span className="block">{profile.name}</span>
             <span className="block text-accent">{profile.role}</span>
           </h1>
           <p className="text-lead mt-8 max-w-2xl text-ink">{profile.headline}</p>
