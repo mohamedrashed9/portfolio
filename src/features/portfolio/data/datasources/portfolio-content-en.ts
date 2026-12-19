@@ -5,9 +5,9 @@ import type { Project } from "../../domain/entities/project";
 export const profileContentEn: Profile = {
   name: "Mohamed Rashed",
   role: "Frontend Developer",
-  headline: "I build bilingual, production-ready web apps with Next.js, React and TypeScript.",
+  headline: "I build multilingual, production-ready web apps with Next.js, React and TypeScript.",
   intro:
-    "I turn product specs and mockups into fast, accessible interfaces that work in English and Arabic, from the first screen to checkout. I structure apps in Clean Architecture, validate every API response, and ship through tests and CI.",
+    "I turn product specs and mockups into fast, accessible interfaces that work in English, Arabic and Russian, from the first screen to checkout. I structure apps in Clean Architecture, validate every API response, and ship through tests and CI.",
   location: "Shebeen El-Kom, Egypt",
   availability: "Open to remote and on-site roles",
   email: "mohamed.rashed.dev@gmail.com",

@@ -22,19 +22,19 @@ const pageText: Record<Locale, { title: string; description: string; ogDescripti
   en: {
     title: "Mohamed Rashed — Frontend Developer",
     description:
-      "Frontend developer building bilingual, production-ready web apps with Next.js, React and TypeScript.",
-    ogDescription: "Bilingual, production-ready web apps with Next.js, React and TypeScript.",
+      "Frontend developer building multilingual, production-ready web apps with Next.js, React and TypeScript.",
+    ogDescription: "Multilingual, production-ready web apps with Next.js, React and TypeScript.",
   },
   ar: {
     title: "محمد راشد — مطوّر واجهات أمامية",
-    description: "مطوّر واجهات أمامية ببني تطبيقات ويب بلغتين وجاهزة للإنتاج بـ Next.js و React و TypeScript.",
-    ogDescription: "تطبيقات ويب بلغتين وجاهزة للإنتاج بـ Next.js و React و TypeScript.",
+    description: "مطوّر واجهات أمامية ببني تطبيقات ويب متعددة اللغات وجاهزة للإنتاج بـ Next.js و React و TypeScript.",
+    ogDescription: "تطبيقات ويب متعددة اللغات وجاهزة للإنتاج بـ Next.js و React و TypeScript.",
   },
   ru: {
     title: "Мохамед Рашед — Frontend-разработчик",
     description:
-      "Frontend-разработчик: двуязычные веб-приложения, готовые к продакшену, на Next.js, React и TypeScript.",
-    ogDescription: "Двуязычные веб-приложения на Next.js, React и TypeScript, готовые к продакшену.",
+      "Frontend-разработчик: многоязычные веб-приложения, готовые к продакшену, на Next.js, React и TypeScript.",
+    ogDescription: "Многоязычные веб-приложения на Next.js, React и TypeScript, готовые к продакшену.",
   },
 };
 

@@ -78,9 +78,9 @@ export const profileContentAr: Profile = {
   ...profileContentEn,
   name: "محمد راشد",
   role: "مطوّر واجهات أمامية",
-  headline: "ببني تطبيقات ويب بلغتين وجاهزة للإنتاج بـ Next.js و React و TypeScript.",
+  headline: "ببني تطبيقات ويب متعددة اللغات وجاهزة للإنتاج بـ Next.js و React و TypeScript.",
   intro:
-    "بحوّل مواصفات المنتج والتصميمات لواجهات سريعة وسهلة الاستخدام بتشتغل بالعربي والإنجليزي، من أول شاشة لحد الدفع. ببني التطبيقات بـ Clean Architecture، وبراجع كل رد من الـ API، وبسلّم الشغل باختبارات و CI.",
+    "بحوّل مواصفات المنتج والتصميمات لواجهات سريعة وسهلة الاستخدام بتشتغل بالعربي والإنجليزي والروسي، من أول شاشة لحد الدفع. ببني التطبيقات بـ Clean Architecture، وبراجع كل رد من الـ API، وبسلّم الشغل باختبارات و CI.",
   location: "شبين الكوم، مصر",
   availability: "متاح للعمل عن بُعد أو من المكتب",
   skills: translateSkills(profileContentEn.skills, skillLabels),
