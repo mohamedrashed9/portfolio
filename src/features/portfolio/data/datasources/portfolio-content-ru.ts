@@ -86,7 +86,7 @@ export const profileContentRu: Profile = {
   skills: translateSkills(profileContentEn.skills, skillLabels),
   experience: [
     {
-      title: "Frontend-разработчик (контракт)",
+      title: "Frontend-разработчик (фриланс)",
       place: "Bisku · Египет",
       period: "2026 – настоящее время",
       details: [

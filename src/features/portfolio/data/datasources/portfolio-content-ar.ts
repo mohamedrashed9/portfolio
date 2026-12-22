@@ -86,7 +86,7 @@ export const profileContentAr: Profile = {
   skills: translateSkills(profileContentEn.skills, skillLabels),
   experience: [
     {
-      title: "مطوّر واجهات أمامية (بعقد)",
+      title: "مطوّر واجهات أمامية (فري لانس)",
       place: "Bisku · مصر",
       period: "2026 – حتى الآن",
       details: [

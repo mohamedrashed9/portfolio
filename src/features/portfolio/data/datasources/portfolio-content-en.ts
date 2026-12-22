@@ -32,7 +32,7 @@ export const profileContentEn: Profile = {
   ],
   experience: [
     {
-      title: "Frontend Developer (Contract)",
+      title: "Frontend Developer (Freelance)",
       place: "Bisku · Egypt",
       period: "2026 – Present",
       details: [
