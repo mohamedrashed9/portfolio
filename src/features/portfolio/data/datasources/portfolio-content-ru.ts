@@ -95,6 +95,12 @@ export const profileContentRu: Profile = {
         "Выпускал код через pull request’ы с линтингом, проверкой типов, unit- и end-to-end-тестами в GitHub Actions.",
       ],
     },
+    {
+      title: "Frontend-разработчик",
+      place: "Trent · Египет",
+      period: "2026",
+      details: ["Разрабатывал пользовательские интерфейсы на React и Next.js."],
+    },
   ],
   education: [
     {

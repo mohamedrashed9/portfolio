@@ -42,6 +42,12 @@ export const profileContentEn: Profile = {
         "Shipped through pull requests with lint, type checks, unit and end-to-end tests in GitHub Actions.",
       ],
     },
+    {
+      title: "Frontend Developer",
+      place: "Trent · Egypt",
+      period: "2026",
+      details: ["Built user interfaces with React and Next.js."],
+    },
   ],
   education: [
     {

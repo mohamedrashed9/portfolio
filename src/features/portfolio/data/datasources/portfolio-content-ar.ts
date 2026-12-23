@@ -95,6 +95,12 @@ export const profileContentAr: Profile = {
         "سلّمت الشغل بـ pull requests فيها lint وفحص للأنواع واختبارات unit و end-to-end على GitHub Actions.",
       ],
     },
+    {
+      title: "مطوّر واجهات أمامية",
+      place: "Trent · مصر",
+      period: "2026",
+      details: ["بنيت واجهات مستخدم بـ React و Next.js."],
+    },
   ],
   education: [
     {
