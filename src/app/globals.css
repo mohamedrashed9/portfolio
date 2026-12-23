@@ -18,6 +18,9 @@
   --color-backdrop-bisku-glow: #2fa274;
   --color-backdrop-mizan: #15120b;
   --color-backdrop-mizan-glow: #c8952a;
+  --color-select-bisku: #1f7a57;
+  --color-select-mizan: #c8952a;
+  --color-select-memories: #2f5bd3;
   --color-backdrop-memories: #101a3a;
   --color-backdrop-memories-glow: #3a68e6;
   --shadow-lift: 0 10px 24px -10px rgb(17 20 19 / 0.45);
@@ -105,9 +108,12 @@ body {
   font-family: var(--font-sans);
 }
 
-::selection {
-  background: var(--color-accent);
-  color: var(--color-surface);
+/* Kept in the base layer so a project card can paint its own selection color with a utility */
+@layer base {
+  ::selection {
+    background: var(--color-accent);
+    color: var(--color-surface);
+  }
 }
 
 /* Hover feedback is motion only, so colors never change on hover. */
