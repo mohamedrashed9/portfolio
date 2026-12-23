@@ -112,21 +112,21 @@ export const projectsContentEn: Project[] = [
     stack: ["JavaScript (ES modules)", "Firebase Auth", "Firestore", "PWA", "Web Push", "Capacitor", "Playwright"],
     screenshots: [
       {
-        src: "/projects/memories-map.png",
+        src: "/projects/memories-home-light.png",
         alt: "Memories Map: a pannable map of places for one month",
         width: 1082,
         height: 2202,
         kind: "mobile",
       },
       {
-        src: "/projects/memories-chat.png",
+        src: "/projects/memories-chat-light.png",
         alt: "Memories Map: live chat with replies and reactions",
         width: 1082,
         height: 2202,
         kind: "mobile",
       },
       {
-        src: "/projects/memories-story.png",
+        src: "/projects/memories-story-dark.png",
         alt: "Memories Map: timeline with a countdown in the dark theme",
         width: 1082,
         height: 2202,
