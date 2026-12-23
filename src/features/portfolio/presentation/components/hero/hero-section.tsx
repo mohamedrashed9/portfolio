@@ -3,6 +3,7 @@ import type { ProjectScreenshot } from "../../../domain/entities/project";
 import type { UiCopy } from "../../i18n/ui-copy";
 import { ButtonLink } from "../shared/button-link";
 import { HeroFacts } from "./hero-facts";
+import { HeroPhoto } from "./hero-photo";
 import { HeroShowcase } from "./hero-showcase";
 
 interface HeroSectionProps {
@@ -11,12 +12,13 @@ interface HeroSectionProps {
   copy: UiCopy["hero"];
 }
 
-/** Opening section: role, headline, intro and contact links, beside a preview of real work. */
+/** Opening section: photo, role, headline, intro and contact links, beside a preview of real work. */
 export function HeroSection({ profile, showcase, copy }: HeroSectionProps) {
   return (
     <section id="top" className="mx-auto max-w-7xl px-5 pt-16 pb-24 sm:px-8 lg:pt-24">
       <div className="grid items-center gap-16 lg:grid-cols-12 lg:gap-10">
         <div className="@container lg:col-span-7">
+          <HeroPhoto photo={profile.photo} name={profile.name} />
           <p className="text-eyebrow mb-8 flex flex-wrap items-center gap-x-3 gap-y-2 text-ink-muted">
             <span className="inline-flex items-center gap-2 text-accent">
               <span className="size-2 rounded-full bg-accent" aria-hidden />

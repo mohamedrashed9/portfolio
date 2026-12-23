@@ -10,6 +10,13 @@ export interface TimelineEntry {
   details: string[];
 }
 
+/** A square portrait of the portfolio owner, served from `public/`. */
+export interface ProfilePhoto {
+  src: string;
+  width: number;
+  height: number;
+}
+
 export interface Profile {
   name: string;
   role: string;
@@ -20,6 +27,7 @@ export interface Profile {
   email: string;
   githubUrl: string;
   linkedinUrl: string;
+  photo: ProfilePhoto;
   cvUrl: string;
   skills: SkillGroup[];
   experience: TimelineEntry[];
