@@ -16,7 +16,7 @@ export function HeroPhoto({ photo, name }: HeroPhotoProps) {
       height={photo.height}
       sizes="128px"
       priority
-      className="size-20 shrink-0 rounded-full border-4 border-surface object-cover shadow-lg ring-1 ring-line sm:size-28 lg:size-32"
+      className="size-16 shrink-0 rounded-full border-4 border-surface object-cover shadow-lg ring-1 ring-line sm:size-28 lg:size-32"
     />
   );
 }
