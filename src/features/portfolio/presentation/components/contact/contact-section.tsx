@@ -8,7 +8,7 @@ interface ContactSectionProps {
   downloadCv: string;
 }
 
-/** Closing call to action with the email, GitHub and CV, followed by the footer line. */
+/** Closing call to action with the email, GitHub, LinkedIn and CV, followed by the footer line. */
 export function ContactSection({ profile, copy, downloadCv }: ContactSectionProps) {
   const year = 2026;
 
@@ -27,6 +27,9 @@ export function ContactSection({ profile, copy, downloadCv }: ContactSectionProp
         <div className="mt-10 flex flex-wrap gap-3">
           <ButtonLink href={profile.githubUrl} variant="ghost-night" external>
             {copy.github}
+          </ButtonLink>
+          <ButtonLink href={profile.linkedinUrl} variant="ghost-night" external>
+            {copy.linkedin}
           </ButtonLink>
           <ButtonLink href={profile.cvUrl} variant="ghost-night" download>
             {downloadCv}

@@ -19,6 +19,7 @@ export interface Profile {
   availability: string;
   email: string;
   githubUrl: string;
+  linkedinUrl: string;
   cvUrl: string;
   skills: SkillGroup[];
   experience: TimelineEntry[];

@@ -12,6 +12,7 @@ export const profileContentEn: Profile = {
   availability: "Open to remote and on-site roles",
   email: "mohamed.rashed.dev@gmail.com",
   githubUrl: "https://github.com/mohamedrashed9",
+  linkedinUrl: "https://www.linkedin.com/in/mohamed-rashed-dev",
   cvUrl: "/Mohamed-Rashed-CV.pdf",
   skills: [
     { label: "Languages", items: ["TypeScript", "JavaScript", "HTML", "CSS"] },

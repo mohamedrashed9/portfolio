@@ -32,11 +32,11 @@ export interface UiCopy {
   openMenu: string;
   closeMenu: string;
   downloadCv: string;
-  hero: { seeWork: string; emailMe: string; github: string; facts: HeroFact[] };
+  hero: { seeWork: string; emailMe: string; github: string; linkedin: string; facts: HeroFact[] };
   work: { eyebrow: string; title: string; stackLabel: string };
   skills: { eyebrow: string; title: string };
   experience: { eyebrow: string; title: string; experience: string; education: string; languages: string };
-  contact: { eyebrow: string; title: string; github: string; builtWith: string };
+  contact: { eyebrow: string; title: string; github: string; linkedin: string; builtWith: string };
 }
 
 const english: UiCopy = {
@@ -55,6 +55,7 @@ const english: UiCopy = {
     seeWork: "See my work",
     emailMe: "Email me",
     github: "GitHub",
+    linkedin: "LinkedIn",
     facts: [
       { value: "EN/AR/RU", label: "Interfaces in three languages, right-to-left included" },
       { value: "200+", label: "Playwright UI tests on one app" },
@@ -75,6 +76,7 @@ const english: UiCopy = {
     eyebrow: "04 · Contact",
     title: "Have a frontend role in mind? Let's talk.",
     github: "GitHub",
+    linkedin: "LinkedIn",
     builtWith: "Built with Next.js and Tailwind CSS",
   },
 };
@@ -95,6 +97,7 @@ const arabic: UiCopy = {
     seeWork: "شوف أعمالي",
     emailMe: "ابعتلي إيميل",
     github: "GitHub",
+    linkedin: "LinkedIn",
     facts: [
       { value: "EN/AR/RU", label: "واجهات بتلات لغات، منها اليمين لليسار" },
       { value: "+200", label: "اختبار Playwright لواجهة تطبيق واحد" },
@@ -115,6 +118,7 @@ const arabic: UiCopy = {
     eyebrow: "04 · التواصل",
     title: "عندك وظيفة Frontend؟ يلا نتكلم.",
     github: "GitHub",
+    linkedin: "LinkedIn",
     builtWith: "معمول بـ Next.js و Tailwind CSS",
   },
 };
@@ -135,6 +139,7 @@ const russian: UiCopy = {
     seeWork: "Мои проекты",
     emailMe: "Написать на почту",
     github: "GitHub",
+    linkedin: "LinkedIn",
     facts: [
       { value: "EN/AR/RU", label: "Интерфейсы на трёх языках, включая справа налево" },
       { value: "200+", label: "UI-тестов Playwright в одном приложении" },
@@ -155,6 +160,7 @@ const russian: UiCopy = {
     eyebrow: "04 · Контакты",
     title: "Ищете frontend-разработчика? Давайте обсудим.",
     github: "GitHub",
+    linkedin: "LinkedIn",
     builtWith: "Сделано на Next.js и Tailwind CSS",
   },
 };

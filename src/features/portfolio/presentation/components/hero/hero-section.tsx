@@ -39,6 +39,9 @@ export function HeroSection({ profile, showcase, copy }: HeroSectionProps) {
             <ButtonLink href={profile.githubUrl} variant="secondary" external>
               {copy.github}
             </ButtonLink>
+            <ButtonLink href={profile.linkedinUrl} variant="secondary" external>
+              {copy.linkedin}
+            </ButtonLink>
           </div>
         </div>
         {showcase && (
