@@ -14,7 +14,7 @@ export function ProjectGallery({ screenshots, backdropClassName = "bg-accent-sof
   const cover = screenshots.find((shot) => shot.kind === "cover");
   if (cover) {
     return (
-      <div className={`rounded-3xl ${backdropClassName} p-4 sm:p-8`}>
+      <div className={`rounded-3xl ${backdropClassName} p-2 sm:p-4`}>
         <CoverImage screenshot={cover} />
       </div>
     );
@@ -39,12 +39,12 @@ export function ProjectGallery({ screenshots, backdropClassName = "bg-accent-sof
 
   const [phone] = phones;
   return (
-    <div className={`relative rounded-3xl ${backdropClassName} p-4 sm:p-8`}>
+    <div className={`relative rounded-3xl ${backdropClassName} p-2 sm:p-4`}>
       <BrowserFrame screenshot={desktop} />
       {phone && (
         <PhoneFrame
           screenshot={phone}
-          className="absolute bottom-3 end-3 w-[24%] max-w-[160px] sm:bottom-5 sm:end-5"
+          className="absolute bottom-2 end-2 w-[24%] max-w-[160px] sm:bottom-4 sm:end-4"
         />
       )}
     </div>

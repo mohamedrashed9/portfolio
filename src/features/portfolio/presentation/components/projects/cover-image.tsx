@@ -14,7 +14,7 @@ export function CoverImage({ screenshot }: CoverImageProps) {
       width={screenshot.width}
       height={screenshot.height}
       sizes="(min-width: 1024px) 640px, 100vw"
-      className="block h-auto w-full rounded-2xl shadow-lift"
+      className="block h-auto w-full rounded-xl shadow-lift"
     />
   );
 }
