@@ -6,7 +6,7 @@ interface HeroPhotoProps {
   name: string;
 }
 
-/** The owner's round portrait at the top of the hero, so visitors see who they would hire. */
+/** The owner's round portrait beside the name in the hero, so visitors see who they would hire. */
 export function HeroPhoto({ photo, name }: HeroPhotoProps) {
   return (
     <Image
@@ -14,9 +14,9 @@ export function HeroPhoto({ photo, name }: HeroPhotoProps) {
       alt={name}
       width={photo.width}
       height={photo.height}
-      sizes="96px"
+      sizes="128px"
       priority
-      className="size-16 shrink-0 rounded-full border-2 border-surface object-cover shadow-md ring-1 ring-line sm:size-20 lg:size-24"
+      className="size-20 shrink-0 rounded-full border-4 border-surface object-cover shadow-lg ring-1 ring-line sm:size-28 lg:size-32"
     />
   );
 }
