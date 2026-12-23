@@ -14,15 +14,13 @@
   --color-night-line: #2a302d;
   --color-on-night: #eef0ec;
   --color-on-night-muted: #a3aaa5;
-  --color-backdrop-bisku: #0d3a2b;
-  --color-backdrop-bisku-glow: #2fa274;
-  --color-backdrop-mizan: #15120b;
-  --color-backdrop-mizan-glow: #c8952a;
-  --color-select-bisku: #1f7a57;
-  --color-select-mizan: #c8952a;
-  --color-select-memories: #2f5bd3;
-  --color-backdrop-memories: #101a3a;
-  --color-backdrop-memories-glow: #3a68e6;
+  /* Project brand colors: a strong shade for text and selection, a pale tint for the gallery panel */
+  --color-brand-bisku: #1f7a57;
+  --color-tint-bisku: #e2efe7;
+  --color-brand-mizan: #94680f;
+  --color-tint-mizan: #f3e8d0;
+  --color-brand-memories: #2f5bd3;
+  --color-tint-memories: #e1e8f8;
   --shadow-lift: 0 10px 24px -10px rgb(17 20 19 / 0.45);
 }
 
@@ -117,23 +115,23 @@ body {
 }
 
 /* Hover feedback is motion only, so colors never change on hover. */
-/* Project gallery backdrops: each project sits on a panel in its own brand color, lit from one corner */
+/* Project gallery backdrops: a pale tint of the brand color that deepens softly toward one corner */
 @utility backdrop-bisku {
   background:
-    radial-gradient(120% 90% at 85% 0%, color-mix(in srgb, var(--color-backdrop-bisku-glow) 55%, transparent), transparent 60%),
-    linear-gradient(160deg, var(--color-backdrop-bisku), color-mix(in srgb, var(--color-backdrop-bisku) 70%, black));
+    radial-gradient(90% 80% at 100% 0%, color-mix(in srgb, var(--color-brand-bisku) 16%, transparent), transparent 70%),
+    linear-gradient(160deg, var(--color-tint-bisku), color-mix(in srgb, var(--color-tint-bisku) 82%, var(--color-brand-bisku)));
 }
 
 @utility backdrop-mizan {
   background:
-    radial-gradient(110% 80% at 15% 0%, color-mix(in srgb, var(--color-backdrop-mizan-glow) 45%, transparent), transparent 60%),
-    linear-gradient(160deg, color-mix(in srgb, var(--color-backdrop-mizan) 85%, var(--color-backdrop-mizan-glow)), var(--color-backdrop-mizan));
+    radial-gradient(90% 80% at 0% 0%, color-mix(in srgb, var(--color-brand-mizan) 16%, transparent), transparent 70%),
+    linear-gradient(160deg, var(--color-tint-mizan), color-mix(in srgb, var(--color-tint-mizan) 82%, var(--color-brand-mizan)));
 }
 
 @utility backdrop-memories {
   background:
-    radial-gradient(120% 90% at 85% 0%, color-mix(in srgb, var(--color-backdrop-memories-glow) 55%, transparent), transparent 60%),
-    linear-gradient(160deg, var(--color-backdrop-memories), color-mix(in srgb, var(--color-backdrop-memories) 70%, black));
+    radial-gradient(90% 80% at 100% 0%, color-mix(in srgb, var(--color-brand-memories) 16%, transparent), transparent 70%),
+    linear-gradient(160deg, var(--color-tint-memories), color-mix(in srgb, var(--color-tint-memories) 82%, var(--color-brand-memories)));
 }
 
 @utility hover-lift {

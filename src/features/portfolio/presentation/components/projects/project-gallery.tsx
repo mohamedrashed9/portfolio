@@ -44,7 +44,7 @@ export function ProjectGallery({ screenshots, backdropClassName = "bg-accent-sof
       {phone && (
         <PhoneFrame
           screenshot={phone}
-          className="absolute -bottom-6 end-3 w-[26%] max-w-[170px] sm:end-6"
+          className="absolute bottom-3 end-3 w-[24%] max-w-[160px] sm:bottom-5 sm:end-5"
         />
       )}
     </div>

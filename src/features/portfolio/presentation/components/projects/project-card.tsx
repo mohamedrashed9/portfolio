@@ -23,13 +23,13 @@ export function ProjectCard({ project, index, stackLabel }: ProjectCardProps) {
         <p className="text-eyebrow text-ink-faint">{project.context}</p>
         <div className="flex flex-col gap-2">
           <h3 className="text-display-lg text-ink">{project.name}</h3>
-          <p className="text-lead text-accent">{project.tagline}</p>
+          <p className={`text-lead ${theme.accentText}`}>{project.tagline}</p>
         </div>
         <p className="text-body text-ink-muted">{project.summary}</p>
         <ul className="flex flex-col gap-3">
           {project.highlights.map((highlight) => (
             <li key={highlight} className="text-body-sm flex gap-3 text-ink">
-              <span className="mt-2 size-1.5 shrink-0 rounded-full bg-accent" aria-hidden />
+              <span className={`mt-2 size-1.5 shrink-0 rounded-full ${theme.bullet}`} aria-hidden />
               {highlight}
             </li>
           ))}
