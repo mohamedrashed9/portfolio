@@ -5,10 +5,12 @@ import { PhoneFrame } from "./phone-frame";
 
 interface ProjectGalleryProps {
   screenshots: ProjectScreenshot[];
+  /** Class that paints the panel behind the screenshots. */
+  backdropClassName?: string;
 }
 
 /** Lays out a project's screenshots: its cover alone, a browser with a phone on top, or a row of phones. */
-export function ProjectGallery({ screenshots }: ProjectGalleryProps) {
+export function ProjectGallery({ screenshots, backdropClassName = "bg-accent-soft" }: ProjectGalleryProps) {
   const cover = screenshots.find((shot) => shot.kind === "cover");
   if (cover) {
     return <CoverImage screenshot={cover} />;
@@ -19,7 +21,7 @@ export function ProjectGallery({ screenshots }: ProjectGalleryProps) {
 
   if (!desktop) {
     return (
-      <div className="flex items-end justify-center gap-3 rounded-3xl bg-accent-soft px-4 pt-10 sm:gap-5 sm:px-8">
+      <div className={`flex items-end justify-center gap-3 rounded-3xl ${backdropClassName} px-4 pt-10 sm:gap-5 sm:px-8`}>
         {phones.map((shot, index) => (
           <PhoneFrame
             key={shot.src}
@@ -33,7 +35,7 @@ export function ProjectGallery({ screenshots }: ProjectGalleryProps) {
 
   const [phone] = phones;
   return (
-    <div className="relative rounded-3xl bg-accent-soft p-4 pb-10 sm:p-8 sm:pb-14">
+    <div className={`relative rounded-3xl ${backdropClassName} p-4 pb-10 sm:p-8 sm:pb-14`}>
       <BrowserFrame screenshot={desktop} />
       {phone && (
         <PhoneFrame

@@ -1,4 +1,5 @@
 import type { Project } from "../../../domain/entities/project";
+import { galleryBackdrop } from "./gallery-backdrop";
 import { ProjectGallery } from "./project-gallery";
 import { ProjectLinks } from "./project-links";
 
@@ -15,7 +16,7 @@ export function ProjectCard({ project, index, stackLabel }: ProjectCardProps) {
   return (
     <article className="grid items-center gap-10 border-t border-line py-16 lg:grid-cols-12 lg:gap-14">
       <div className={`lg:col-span-7 ${isReversed ? "lg:order-2" : ""}`}>
-        <ProjectGallery screenshots={project.screenshots} />
+        <ProjectGallery screenshots={project.screenshots} backdropClassName={galleryBackdrop(project.slug)} />
       </div>
       <div className={`flex flex-col gap-6 lg:col-span-5 ${isReversed ? "lg:order-1" : ""}`}>
         <p className="text-eyebrow text-ink-faint">{project.context}</p>
