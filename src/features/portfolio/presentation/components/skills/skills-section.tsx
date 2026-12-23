@@ -10,7 +10,7 @@ interface SkillsSectionProps {
 /** Dark band that groups the tools and practices I work with. */
 export function SkillsSection({ skills, copy }: SkillsSectionProps) {
   return (
-    <section id="skills" className="scroll-mt-16 bg-night py-24">
+    <section id="skills" className="scroll-mt-16 bg-night py-16 sm:py-24">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading eyebrow={copy.eyebrow} title={copy.title} tone="night" />
         <div className="grid gap-px overflow-hidden rounded-2xl border border-night-line bg-night-line sm:grid-cols-2 lg:grid-cols-3">

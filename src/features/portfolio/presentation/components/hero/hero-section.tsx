@@ -15,8 +15,8 @@ interface HeroSectionProps {
 /** Opening section: photo, role, headline, intro and contact links, beside a preview of real work. */
 export function HeroSection({ profile, showcase, copy }: HeroSectionProps) {
   return (
-    <section id="top" className="mx-auto max-w-7xl px-5 pt-16 pb-24 sm:px-8 lg:pt-24">
-      <div className="grid items-center gap-16 lg:grid-cols-12 lg:gap-10">
+    <section id="top" className="mx-auto max-w-7xl px-5 pt-10 pb-14 sm:px-8 sm:pt-16 sm:pb-24 lg:pt-24">
+      <div className="grid items-center gap-12 sm:gap-16 lg:grid-cols-12 lg:gap-10">
         <div className="@container lg:col-span-7">
           <p className="text-eyebrow mb-8 flex flex-col gap-2 text-ink-muted sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-3">
             <span className="inline-flex items-center gap-2 text-accent">

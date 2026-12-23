@@ -14,17 +14,17 @@ export function ContactSection({ profile, copy, downloadCv }: ContactSectionProp
 
   return (
     <footer id="contact" className="scroll-mt-16 bg-night text-on-night">
-      <div className="mx-auto max-w-7xl px-5 py-24 sm:px-8">
+      <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24">
         <p className="text-eyebrow mb-6 text-on-night-muted">{copy.eyebrow}</p>
         <h2 className="text-display-xl max-w-4xl">{copy.title}</h2>
         <a
           href={`mailto:${profile.email}`}
           dir="ltr"
-          className="text-lead link-underline mt-10 inline-block break-all text-on-night"
+          className="text-lead link-underline mt-8 sm:mt-10 inline-block break-all text-on-night"
         >
           {profile.email}
         </a>
-        <div className="mt-10 flex flex-wrap gap-3">
+        <div className="mt-8 flex flex-wrap gap-3 sm:mt-10">
           <ButtonLink href={profile.githubUrl} variant="ghost-night" external>
             {copy.github}
           </ButtonLink>

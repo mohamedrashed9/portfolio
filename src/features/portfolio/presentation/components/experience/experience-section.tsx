@@ -11,9 +11,9 @@ interface ExperienceSectionProps {
 /** Work experience next to education and spoken languages. */
 export function ExperienceSection({ profile, copy }: ExperienceSectionProps) {
   return (
-    <section id="experience" className="mx-auto max-w-7xl scroll-mt-16 px-5 py-24 sm:px-8">
+    <section id="experience" className="mx-auto max-w-7xl scroll-mt-16 px-5 py-16 sm:px-8 sm:py-24">
       <SectionHeading eyebrow={copy.eyebrow} title={copy.title} />
-      <div className="grid gap-12 lg:grid-cols-2">
+      <div className="grid gap-10 sm:gap-12 lg:grid-cols-2">
         <div>
           <h3 className="text-eyebrow mb-4 text-ink-muted">{copy.experience}</h3>
           <ul>

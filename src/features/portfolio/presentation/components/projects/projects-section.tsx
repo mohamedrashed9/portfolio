@@ -11,7 +11,7 @@ interface ProjectsSectionProps {
 /** The "Selected work" section listing every project. */
 export function ProjectsSection({ projects, copy }: ProjectsSectionProps) {
   return (
-    <section id="work" className="mx-auto max-w-7xl scroll-mt-16 px-5 py-20 sm:px-8">
+    <section id="work" className="mx-auto max-w-7xl scroll-mt-16 px-5 py-12 sm:px-8 sm:py-20">
       <SectionHeading eyebrow={copy.eyebrow} title={copy.title} />
       {projects.map((project, index) => (
         <ProjectCard key={project.slug} project={project} index={index} stackLabel={copy.stackLabel} />
