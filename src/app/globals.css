@@ -18,6 +18,8 @@
   --color-backdrop-bisku-glow: #2fa274;
   --color-backdrop-mizan: #15120b;
   --color-backdrop-mizan-glow: #c8952a;
+  --color-backdrop-memories: #101a3a;
+  --color-backdrop-memories-glow: #3a68e6;
   --shadow-lift: 0 10px 24px -10px rgb(17 20 19 / 0.45);
 }
 
@@ -120,6 +122,12 @@ body {
   background:
     radial-gradient(110% 80% at 15% 0%, color-mix(in srgb, var(--color-backdrop-mizan-glow) 45%, transparent), transparent 60%),
     linear-gradient(160deg, color-mix(in srgb, var(--color-backdrop-mizan) 85%, var(--color-backdrop-mizan-glow)), var(--color-backdrop-mizan));
+}
+
+@utility backdrop-memories {
+  background:
+    radial-gradient(120% 90% at 85% 0%, color-mix(in srgb, var(--color-backdrop-memories-glow) 55%, transparent), transparent 60%),
+    linear-gradient(160deg, var(--color-backdrop-memories), color-mix(in srgb, var(--color-backdrop-memories) 70%, black));
 }
 
 @utility hover-lift {

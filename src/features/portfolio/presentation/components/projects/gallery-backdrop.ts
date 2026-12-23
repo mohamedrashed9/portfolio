@@ -2,6 +2,7 @@
 const backdropBySlug: Record<string, string> = {
   "bisku-market": "backdrop-bisku",
   mizan: "backdrop-mizan",
+  "memories-map": "backdrop-memories",
 };
 
 /** Returns the backdrop class for a project, or the soft accent panel when it has no color of its own. */

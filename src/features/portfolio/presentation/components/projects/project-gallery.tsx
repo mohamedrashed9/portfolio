@@ -13,7 +13,11 @@ interface ProjectGalleryProps {
 export function ProjectGallery({ screenshots, backdropClassName = "bg-accent-soft" }: ProjectGalleryProps) {
   const cover = screenshots.find((shot) => shot.kind === "cover");
   if (cover) {
-    return <CoverImage screenshot={cover} />;
+    return (
+      <div className={`rounded-3xl ${backdropClassName} p-4 sm:p-8`}>
+        <CoverImage screenshot={cover} />
+      </div>
+    );
   }
 
   const desktop = screenshots.find((shot) => shot.kind === "desktop");
@@ -35,7 +39,7 @@ export function ProjectGallery({ screenshots, backdropClassName = "bg-accent-sof
 
   const [phone] = phones;
   return (
-    <div className={`relative rounded-3xl ${backdropClassName} p-4 pb-10 sm:p-8 sm:pb-14`}>
+    <div className={`relative rounded-3xl ${backdropClassName} p-4 sm:p-8`}>
       <BrowserFrame screenshot={desktop} />
       {phone && (
         <PhoneFrame
