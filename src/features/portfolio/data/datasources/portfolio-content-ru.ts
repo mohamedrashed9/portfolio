@@ -54,6 +54,7 @@ const projectTexts: Record<string, ProjectText> = {
       "Memories Map: карта мест за один месяц",
       "Memories Map: чат с ответами и реакциями",
       "Memories Map: общий фотоальбом в тёмной теме",
+      "Memories Map: экраны карты, чата и фотоальбома рядом",
     ],
     linkLabels: ["Скриншоты"],
   },

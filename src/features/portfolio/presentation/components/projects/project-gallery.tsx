@@ -1,13 +1,19 @@
 import type { ProjectScreenshot } from "../../../domain/entities/project";
 import { BrowserFrame } from "./browser-frame";
+import { CoverImage } from "./cover-image";
 import { PhoneFrame } from "./phone-frame";
 
 interface ProjectGalleryProps {
   screenshots: ProjectScreenshot[];
 }
 
-/** Lays out a project's screenshots: a browser with a phone on top, or a row of phones. */
+/** Lays out a project's screenshots: its cover alone, a browser with a phone on top, or a row of phones. */
 export function ProjectGallery({ screenshots }: ProjectGalleryProps) {
+  const cover = screenshots.find((shot) => shot.kind === "cover");
+  if (cover) {
+    return <CoverImage screenshot={cover} />;
+  }
+
   const desktop = screenshots.find((shot) => shot.kind === "desktop");
   const phones = screenshots.filter((shot) => shot.kind === "mobile");
 

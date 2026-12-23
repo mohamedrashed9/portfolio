@@ -1,5 +1,5 @@
-/** How a screenshot should be framed: a desktop browser window or a phone. */
-export type ScreenshotKind = "desktop" | "mobile";
+/** How a screenshot is shown: in a browser window, in a phone, or as a ready-made cover image. */
+export type ScreenshotKind = "desktop" | "mobile" | "cover";
 
 export interface ProjectScreenshot {
   src: string;

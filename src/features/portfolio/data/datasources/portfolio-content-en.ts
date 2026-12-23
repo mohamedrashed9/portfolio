@@ -132,6 +132,13 @@ export const projectsContentEn: Project[] = [
         height: 2202,
         kind: "mobile",
       },
+      {
+        src: "/projects/memories-cover.jpg",
+        alt: "Memories Map: the map, chat and photo album screens side by side",
+        width: 2400,
+        height: 1650,
+        kind: "cover",
+      },
     ],
     links: [{ label: "Screenshots", href: "https://github.com/mohamedrashed9/Memories-map" }],
     note: "Source code is private. Screenshots use made-up demo data.",
