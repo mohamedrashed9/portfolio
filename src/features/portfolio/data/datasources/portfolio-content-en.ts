@@ -126,8 +126,8 @@ export const projectsContentEn: Project[] = [
         kind: "mobile",
       },
       {
-        src: "/projects/memories-story-dark.png",
-        alt: "Memories Map: timeline with a countdown in the dark theme",
+        src: "/projects/memories-album-dark.png",
+        alt: "Memories Map: shared photo album in the dark theme",
         width: 1082,
         height: 2202,
         kind: "mobile",

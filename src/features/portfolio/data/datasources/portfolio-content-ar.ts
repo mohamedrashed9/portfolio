@@ -53,7 +53,7 @@ const projectTexts: Record<string, ProjectText> = {
     screenshotAlts: [
       "Memories Map: خريطة أماكن شهر واحد قابلة للتحريك",
       "Memories Map: شات مباشر بالردود والتفاعلات",
-      "Memories Map: خط زمني بعدّاد تنازلي في الوضع الغامق",
+      "Memories Map: ألبوم صور مشترك في الوضع الغامق",
     ],
     linkLabels: ["صور الشاشات"],
   },
