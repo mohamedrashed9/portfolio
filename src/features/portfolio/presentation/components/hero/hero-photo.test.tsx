@@ -14,6 +14,6 @@ describe("Hero photo", () => {
     render(<HeroSection profile={profile} copy={getUiCopy(locale).hero} />);
 
     const photo = screen.getByRole("img", { name: profile.name });
-    expect(decodeURIComponent(photo.getAttribute("src") ?? "")).toContain("/mohamed-rashed.jpg");
+    expect(decodeURIComponent(photo.getAttribute("src") ?? "")).toContain("/mohamed-rashed-portrait.jpg");
   });
 });

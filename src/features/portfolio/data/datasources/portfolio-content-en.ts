@@ -13,7 +13,7 @@ export const profileContentEn: Profile = {
   email: "mohamed.rashed.dev@gmail.com",
   githubUrl: "https://github.com/mohamedrashed9",
   linkedinUrl: "https://www.linkedin.com/in/mohamed-rashed-dev",
-  photo: { src: "/mohamed-rashed.jpg", width: 480, height: 480 },
+  photo: { src: "/mohamed-rashed-portrait.jpg", width: 360, height: 360 },
   cvUrl: "/Mohamed-Rashed-CV.pdf",
   skills: [
     { label: "Languages", items: ["TypeScript", "JavaScript", "HTML", "CSS"] },
