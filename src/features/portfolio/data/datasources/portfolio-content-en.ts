@@ -133,7 +133,7 @@ export const projectsContentEn: Project[] = [
         kind: "mobile",
       },
       {
-        src: "/projects/memories-cover.jpg",
+        src: "/projects/memories-cover-map.jpg",
         alt: "Memories Map: the map, chat and photo album screens side by side",
         width: 2400,
         height: 1650,
