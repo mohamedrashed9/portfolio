@@ -38,6 +38,14 @@ const pageText: Record<Locale, { title: string; description: string; ogDescripti
   },
 };
 
+// Shown when the site link is shared (LinkedIn, WhatsApp): the home page itself, not one project.
+const linkPreviewImage = {
+  url: "/portfolio-preview.jpg",
+  width: 1200,
+  height: 630,
+  alt: "Mohamed Rashed, Frontend Developer: portfolio home page",
+};
+
 /** Page metadata for one language, with hreflang links that tie every language version together. */
 export function buildPortfolioMetadata(locale: Locale): Metadata {
   const text = pageText[locale];
@@ -51,7 +59,7 @@ export function buildPortfolioMetadata(locale: Locale): Metadata {
     openGraph: {
       title: text.title,
       description: text.ogDescription,
-      images: ["/projects/bisku-home.jpg"],
+      images: [linkPreviewImage],
       type: "website",
       locale: openGraphLocales[locale],
     },
