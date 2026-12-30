@@ -33,6 +33,19 @@ describe("getProjects", () => {
   });
 });
 
+describe("project covers", () => {
+  it.each(["en", "ar", "ru"] as const)("gives every project one ready-made cover, described in its language (%s)", async (locale) => {
+    const projects = await getProjects({ repository: portfolioRepository, locale });
+    const scripts = { en: /[A-Za-z]/, ar: /[\u0600-\u06FF]/, ru: /[\u0400-\u04FF]/ };
+
+    for (const project of projects) {
+      const covers = project.screenshots.filter((shot) => shot.kind === "cover");
+      expect(covers, project.slug).toHaveLength(1);
+      expect(covers[0].alt).toMatch(scripts[locale]);
+    }
+  });
+});
+
 describe("getProjects in Russian", () => {
   it("serves the same projects, in the same order and with the same links, in Russian", async () => {
     const english = await getProjects({ repository: portfolioRepository, locale: "en" });

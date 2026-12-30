@@ -1,24 +1,16 @@
-import type { ProjectScreenshot } from "../../../domain/entities/project";
-import { BrowserFrame } from "../projects/browser-frame";
-import { PhoneFrame } from "../projects/phone-frame";
+import Image from "next/image";
 
-interface HeroShowcaseProps {
-  desktop: ProjectScreenshot;
-  phone: ProjectScreenshot;
-}
-
-/** A tilted preview of real work (a browser and a phone) that fills the hero's right side. */
-export function HeroShowcase({ desktop, phone }: HeroShowcaseProps) {
+/** One ready-made picture of real work (a browser and a phone) that fills the hero's right side. */
+export function HeroShowcase() {
   return (
-    <div className="relative mx-auto w-full max-w-xl" aria-hidden>
-      <div className="absolute inset-x-6 top-10 -bottom-6 rounded-[2rem] bg-accent-soft" />
-      <div className="relative rotate-[-2deg] pt-4 pe-10">
-        <BrowserFrame screenshot={desktop} />
-      </div>
-      <PhoneFrame
-        screenshot={phone}
-        className="absolute -bottom-10 end-0 w-[34%] max-w-[190px] rotate-[4deg]"
-      />
-    </div>
+    <Image
+      src="/projects/hero-showcase.webp"
+      alt=""
+      width={1617}
+      height={1275}
+      sizes="(min-width: 1024px) 520px, 100vw"
+      priority
+      className="mx-auto block h-auto w-full max-w-xl"
+    />
   );
 }

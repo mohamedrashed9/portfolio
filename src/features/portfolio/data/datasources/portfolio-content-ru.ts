@@ -35,6 +35,7 @@ const projectTexts: Record<string, ProjectText> = {
     screenshotAlts: [
       "Главная страница Bisku Market на десктопе с категориями и промо-баннерами",
       "Главная страница Bisku Market на арабском на телефоне",
+      "Главная страница Bisku Market: английская версия на десктопе и арабская на телефоне",
     ],
     linkLabels: ["Скриншоты"],
   },
@@ -69,7 +70,11 @@ const projectTexts: Record<string, ProjectText> = {
       "Unit- и Playwright-тесты, деплой на Vercel.",
     ],
     note: "Исходный код закрыт.",
-    screenshotAlts: ["Первый экран лендинга Mizan на десктопе", "Лендинг Mizan на арабском на телефоне"],
+    screenshotAlts: [
+      "Первый экран лендинга Mizan на десктопе",
+      "Лендинг Mizan на арабском на телефоне",
+      "Лендинг Mizan: английская версия на десктопе и арабская на телефоне",
+    ],
     linkLabels: ["Скриншоты"],
   },
 };

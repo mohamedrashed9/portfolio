@@ -1,5 +1,4 @@
 import type { Profile } from "../../../domain/entities/profile";
-import type { ProjectScreenshot } from "../../../domain/entities/project";
 import type { UiCopy } from "../../i18n/ui-copy";
 import { ButtonLink } from "../shared/button-link";
 import { HeroFacts } from "./hero-facts";
@@ -8,12 +7,11 @@ import { HeroShowcase } from "./hero-showcase";
 
 interface HeroSectionProps {
   profile: Profile;
-  showcase?: { desktop: ProjectScreenshot; phone: ProjectScreenshot };
   copy: UiCopy["hero"];
 }
 
 /** Opening section: photo, role, headline, intro and contact links, beside a preview of real work. */
-export function HeroSection({ profile, showcase, copy }: HeroSectionProps) {
+export function HeroSection({ profile, copy }: HeroSectionProps) {
   return (
     <section className="mx-auto max-w-7xl px-5 pt-10 pb-14 sm:px-8 sm:pt-16 sm:pb-24 lg:pt-24">
       <div className="grid items-center gap-12 sm:gap-16 lg:grid-cols-12 lg:gap-10">
@@ -53,11 +51,9 @@ export function HeroSection({ profile, showcase, copy }: HeroSectionProps) {
             </ButtonLink>
           </div>
         </div>
-        {showcase && (
-          <div className="lg:col-span-5">
-            <HeroShowcase desktop={showcase.desktop} phone={showcase.phone} />
-          </div>
-        )}
+        <div className="lg:col-span-5">
+          <HeroShowcase />
+        </div>
       </div>
       <HeroFacts facts={copy.facts} />
     </section>

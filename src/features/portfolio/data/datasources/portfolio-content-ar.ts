@@ -35,6 +35,7 @@ const projectTexts: Record<string, ProjectText> = {
     screenshotAlts: [
       "الصفحة الرئيسية لـ Bisku Market على الكمبيوتر بأقسام وعروض",
       "الصفحة الرئيسية لـ Bisku Market بالعربي على الموبايل",
+      "الصفحة الرئيسية لـ Bisku Market بالإنجليزي على الكمبيوتر وبالعربي على الموبايل",
     ],
     linkLabels: ["صور الشاشات"],
   },
@@ -69,7 +70,11 @@ const projectTexts: Record<string, ProjectText> = {
       "اختبارات Unit و Playwright، ومنشورة على Vercel.",
     ],
     note: "الكود خاص.",
-    screenshotAlts: ["الجزء الأول من صفحة ميزان على الكمبيوتر", "صفحة ميزان بالعربي على الموبايل"],
+    screenshotAlts: [
+      "الجزء الأول من صفحة ميزان على الكمبيوتر",
+      "صفحة ميزان بالعربي على الموبايل",
+      "صفحة ميزان بالإنجليزي على الكمبيوتر وبالعربي على الموبايل",
+    ],
     linkLabels: ["صور الشاشات"],
   },
 };
