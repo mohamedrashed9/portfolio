@@ -3,22 +3,18 @@ import type { ProjectScreenshot } from "../../../domain/entities/project";
 
 interface PhoneFrameProps {
   screenshot: ProjectScreenshot;
-  /** Adds a strip with the camera above the screenshot, so the round corners never cut a web page's header. */
-  hasStatusBar?: boolean;
+  /** Adds an empty strip above the screenshot, so the round corners never cut a web page's header. */
+  hasTopGap?: boolean;
   className?: string;
 }
 
 /** Shows a mobile screenshot inside a phone outline that keeps its proportions at any width. */
-export function PhoneFrame({ screenshot, hasStatusBar = false, className = "" }: PhoneFrameProps) {
+export function PhoneFrame({ screenshot, hasTopGap = false, className = "" }: PhoneFrameProps) {
   return (
     <div className={`@container ${className}`}>
       <div className="phone-bezel">
         <div className="phone-screen">
-          {hasStatusBar && (
-            <div className="phone-status-bar" aria-hidden>
-              <span className="phone-camera" />
-            </div>
-          )}
+          {hasTopGap && <div className="phone-top-gap" aria-hidden />}
           <Image
             src={screenshot.src}
             alt={screenshot.alt}

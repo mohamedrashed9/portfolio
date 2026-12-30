@@ -149,18 +149,8 @@ body {
   background: var(--color-surface);
 }
 
-@utility phone-status-bar {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  height: 11cqw;
-}
-
-@utility phone-camera {
-  width: 26cqw;
+@utility phone-top-gap {
   height: 6cqw;
-  border-radius: 3cqw;
-  background: var(--color-ink);
 }
 
 @utility hover-lift {

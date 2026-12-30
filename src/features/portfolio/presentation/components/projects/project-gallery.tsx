@@ -45,7 +45,7 @@ export function ProjectGallery({ screenshots, backdropClassName = "bg-accent-sof
       {phone && (
         <PhoneFrame
           screenshot={phone}
-          hasStatusBar
+          hasTopGap
           className="absolute right-[6%] bottom-[7%] w-[23%] max-w-[156px]"
         />
       )}
