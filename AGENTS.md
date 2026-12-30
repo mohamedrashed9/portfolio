@@ -15,3 +15,9 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
 
 <!-- END:nextjs-agent-upgrade -->
+
+## Publishing (default for every change)
+
+- When a change is finished and its tests, lint and build pass, commit it and push to `origin master` in the same turn, without asking first.
+- A push to `master` deploys to production on Vercel. Wait for the commit's Vercel status and report the real result.
+- Stage only the files that belong to the change; leave unrelated untracked files alone.
