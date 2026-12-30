@@ -158,14 +158,14 @@ export const projectsContentEn: Project[] = [
     stack: ["Next.js", "TypeScript", "Tailwind CSS v4", "next-intl", "Vercel"],
     screenshots: [
       {
-        src: "/projects/mizan-hero.png",
+        src: "/projects/mizan-hero-v2.png",
         alt: "Mizan landing page hero on desktop",
         width: 2880,
-        height: 1800,
+        height: 1782,
         kind: "desktop",
       },
       {
-        src: "/projects/mizan-mobile-ar.png",
+        src: "/projects/mizan-mobile-ar-v2.png",
         alt: "Mizan landing page in Arabic on a phone",
         width: 780,
         height: 1688,

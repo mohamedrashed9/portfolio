@@ -37,6 +37,7 @@ export function ProjectGallery({ screenshots, backdropClassName = "bg-accent-sof
     );
   }
 
+  // The phone stays on the right in every language: the desktop shots are left-to-right, so their text is on the left.
   const [phone] = phones;
   return (
     <div className={`relative rounded-3xl ${backdropClassName} p-2 sm:p-4`}>
@@ -44,7 +45,8 @@ export function ProjectGallery({ screenshots, backdropClassName = "bg-accent-sof
       {phone && (
         <PhoneFrame
           screenshot={phone}
-          className="absolute bottom-2 end-2 w-[24%] max-w-[160px] sm:bottom-4 sm:end-4"
+          hasStatusBar
+          className="absolute right-[6%] bottom-[7%] w-[23%] max-w-[156px]"
         />
       )}
     </div>

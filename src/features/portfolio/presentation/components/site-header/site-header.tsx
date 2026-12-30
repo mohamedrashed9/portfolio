@@ -18,11 +18,11 @@ export function SiteHeader({ name, cvUrl, locale }: SiteHeaderProps) {
   return (
     <header className="sticky top-0 z-20 border-b border-night-line bg-night">
       <div className="relative mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-5 sm:px-8">
-        <a href="#top" className="group flex min-w-0 items-center gap-3">
-          <span className="flex size-10 shrink-0 items-center justify-center rounded-full border border-night-line text-on-night transition-transform duration-200 group-hover:scale-110">
-            <CodeMark className="size-5" />
+        <a href="#top" className="group flex min-w-0 items-center gap-2.5">
+          <span className="flex size-8 shrink-0 items-center justify-center rounded-full border border-night-line text-on-night transition-transform duration-200 group-hover:scale-110">
+            <CodeMark className="size-4" />
           </span>
-          <span className="text-body truncate tracking-tight text-on-night sm:text-lead font-normal">{name}</span>
+          <span className="text-body truncate tracking-tight text-on-night">{name}</span>
         </a>
         <nav aria-label={copy.navLabel} className="hidden items-center gap-8 md:flex">
           {copy.nav.map((item) => (

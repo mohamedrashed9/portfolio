@@ -22,6 +22,7 @@
   --color-brand-memories: #2f5bd3;
   --color-tint-memories: #e1e8f8;
   --shadow-lift: 0 10px 24px -10px rgb(17 20 19 / 0.45);
+  --shadow-phone: 0 18px 36px -14px rgb(20 23 22 / 0.5);
 }
 
 @theme inline {
@@ -132,6 +133,34 @@ body {
   background:
     radial-gradient(90% 80% at 100% 0%, color-mix(in srgb, var(--color-brand-memories) 16%, transparent), transparent 70%),
     linear-gradient(160deg, var(--color-tint-memories), color-mix(in srgb, var(--color-tint-memories) 82%, var(--color-brand-memories)));
+}
+
+/* Phone frame: every size follows the phone's own width, so the outline keeps its shape at any scale */
+@utility phone-bezel {
+  padding: 2.8cqw;
+  border-radius: 15cqw;
+  background: var(--color-ink);
+  box-shadow: var(--shadow-phone);
+}
+
+@utility phone-screen {
+  overflow: hidden;
+  border-radius: 12.2cqw;
+  background: var(--color-surface);
+}
+
+@utility phone-status-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 11cqw;
+}
+
+@utility phone-camera {
+  width: 26cqw;
+  height: 6cqw;
+  border-radius: 3cqw;
+  background: var(--color-ink);
 }
 
 @utility hover-lift {
