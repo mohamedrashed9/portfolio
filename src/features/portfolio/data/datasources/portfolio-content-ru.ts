@@ -47,7 +47,7 @@ const projectTexts: Record<string, ProjectText> = {
       "Чат с ответами, реакциями, голосовыми сообщениями, отправкой фото, отметками о прочтении и статусом «в сети».",
       "Живые обновления Firestore с офлайн-кэшем; доступ защищён security rules.",
       "Устанавливаемое PWA с Web Push, обёрнутое для Android через Capacitor и FCM.",
-      "Более 200 UI-тестов Playwright на заглушке Firebase в памяти.",
+      "Более 800 UI-тестов Playwright на заглушке Firebase в памяти.",
     ],
     note: "Исходный код закрыт. На скриншотах вымышленные демо-данные.",
     screenshotAlts: [

@@ -107,7 +107,7 @@ export const projectsContentEn: Project[] = [
       "Live chat with replies, reactions, voice notes, photo sending, seen ticks and online status.",
       "Firestore live listeners with an offline cache; access enforced by security rules.",
       "Installable PWA with Web Push, wrapped for Android with Capacitor and FCM.",
-      "200+ Playwright UI tests against an in-memory stand-in for Firebase.",
+      "800+ Playwright UI tests against an in-memory stand-in for Firebase.",
     ],
     stack: ["JavaScript (ES modules)", "Firebase Auth", "Firestore", "PWA", "Web Push", "Capacitor", "Playwright"],
     screenshots: [

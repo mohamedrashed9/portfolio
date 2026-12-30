@@ -58,7 +58,7 @@ const english: UiCopy = {
     linkedin: "LinkedIn",
     facts: [
       { value: "EN/AR/RU", label: "Interfaces in three languages, right-to-left included" },
-      { value: "200+", label: "Playwright UI tests on one app" },
+      { value: "800+", label: "Playwright UI tests on one app" },
       { value: "13", label: "Feature slices in one production app" },
       { value: "PWA", label: "Offline-ready, shipped to Android" },
     ],
@@ -100,7 +100,7 @@ const arabic: UiCopy = {
     linkedin: "LinkedIn",
     facts: [
       { value: "EN/AR/RU", label: "واجهات بتلات لغات، منها اليمين لليسار" },
-      { value: "+200", label: "اختبار Playwright لواجهة تطبيق واحد" },
+      { value: "+800", label: "اختبار Playwright لواجهة تطبيق واحد" },
       { value: "13", label: "جزء مستقل في تطبيق واحد شغال" },
       { value: "PWA", label: "بيشتغل من غير إنترنت ومتاح على أندرويد" },
     ],
@@ -142,7 +142,7 @@ const russian: UiCopy = {
     linkedin: "LinkedIn",
     facts: [
       { value: "EN/AR/RU", label: "Интерфейсы на трёх языках, включая справа налево" },
-      { value: "200+", label: "UI-тестов Playwright в одном приложении" },
+      { value: "800+", label: "UI-тестов Playwright в одном приложении" },
       { value: "13", label: "Модулей в одном рабочем приложении" },
       { value: "PWA", label: "Работает офлайн, выпущено под Android" },
     ],
